@@ -2,6 +2,20 @@
   Style for Homepage
 */
 
+.home-intro {
+  margin-top: 2rem;
+  max-width: 40rem;
+  color: var(--text-color);
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  + #post-list {
+    margin-top: 2.5rem;
+  }
+}
+
 #post-list {
   margin-top: 2rem;
 
@@ -85,7 +99,7 @@
 
 .pagination {
   color: var(--text-color);
-  font-family: Lato, sans-serif;
+  font-family: $font-family-heading;
   justify-content: space-evenly;
 
   a:hover {

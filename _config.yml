@@ -12,14 +12,15 @@ timezone: America/New_York
 # ↓ --------------------------
 
 title: Michael Gao
-tagline: My personal website
-description:
+tagline: archive of stuff
+description: >-
+  write-ups of projects
 
 url: "https://migaol.github.io"
 
 social:
   name: Michael Gao
-  email: gaom1738@gmail.com
+  email: migaol.zq@gmail.com
   links:
     github: https://github.com/migaol
 
@@ -31,11 +32,11 @@ cdn:
 
 theme_mode: # [light | dark]
 
-avatar: "./assets/img/me.png" # the avatar on sidebar, support local or CORS resources
+avatar: "/assets/img/me.jpg" # the avatar on sidebar, support local or CORS resources
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image:
+social_preview_image: /assets/img/me.jpg
 
 # boolean type, the global switch for TOC in posts.
 toc: true

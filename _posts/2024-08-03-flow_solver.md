@@ -7,9 +7,9 @@ tags: [projects]
 media_subpath: /assets/img/2024-08-03-flow_solver
 math: true
 image:
-  path: https://images.squarespace-cdn.com/content/v1/586beec5e58c624be9f7b5a2/1483733488663-JYE1NGU7MZCBOTGO9JQI/image-asset.jpeg?format=2500w
-  lqip: https://images.squarespace-cdn.com/content/v1/586beec5e58c624be9f7b5a2/1483733488663-JYE1NGU7MZCBOTGO9JQI/image-asset.jpeg?format=250w
-  alt: Flow Free
+  path: preview.jpg
+  lqip: data:image/jpeg;base64,/9j//gAQTGF2YzYyLjI4LjEwMgD/2wBDAAgQEBMQExYWFhYWFhoYGhsbGxoaGhobGxsdHR0iIiIdHR0bGx0dICAiIiUmJSMjIiMmJigoKDAwLi44ODpFRVP/xACHAAEBAQEBAQAAAAAAAAAAAAAFAwIABAcBAQEBAQEBAAAAAAAAAAAAAAMEAQYFAhAAAgECBAUEAgMBAAAAAAAAAQIRACESAyIEMVGzBXFBMnJCsjNhwSMTEQACAQMBBQUIAwEAAAAAAAABAhEAAxIhMXIEEyLBMnGyUkIzUUGh0YFhwiORsf/AABEIABUAKAMBEgACEgADEgD/2gAMAwEAAhEDEQA/APkm2YHHAiw/IVrZss5pj2rzI4sB6eaFQQ6T6qVl5r20BjN4mJjSkmXt71IcCrErOImKchDlk4VEKLyRq082uSDeBU2xOF0QJmZk6oE3NhFbZ4i/zra818cwMZ0xnw2fmqLfL4bmMt4s+BVejGDM7aOAyucFEAwZ1JH6rVGZRMAFzE6/Gua6rwthMEgWj+SK9QVxl4gThFuJjnhmeV+EVXZbFrvUVlnAIiRPzGormy0nU6nXZ9aYKXtACDDAwSBpH7qmbeWPLG2O83xqGkkg5aLpZhhZjEAkfcj09a2p/wBAbz/ze8wZAeDauhuG9bVXXibr9aKQYHe8CajQBuGeRPWvkNRFQDi1tBKlhBnZ+a+X6L2mkSPrRu7YLl5EidB6j1ruY/XHJ+s9LxQm88H2m/6agQ/1puio7JjPxHlFPiTcvR6+wUZsBiOcOar1Fqnbvdm/FeotIGwu2m2w8/4DRN3re92GlAlX3e0Vq7H8O0U0N1hXAy4oMgghTGECDpMi1EPxr0LvCAvkjYBlUwRlt12yPjXsN7O4nlFTh9NdaH7mlzulIgZZAmTLyeECNIiPFDCufHBmZNydI7sfyr3KpFyDMbKnpdHxuTEQjjn9WP8AdQ2/E/F/wNRcvlcOwmesfKPZaqrvuW3h5Wpi5d5O0/eiXvCpd0Yh8rw/Wep919+V4zOs9c+gm3b3RWp7tN0VQGK3L0evsFGfeXd/sFf/2Q==
+  alt: Part of a large Flow Free puzzle solved by the bot
 ---
 
 ## **Too long, didn't read**
@@ -18,8 +18,6 @@ For readers who are just interested in seeing the bot in action, here is a time 
 
 ---
 ## **Introduction**
-
-![Flow Free app icon](https://images.squarespace-cdn.com/content/v1/586beec5e58c624be9f7b5a2/1483742317507-AJVS9HFEUN3Y3BNRDOGJ/image-asset.png?format=1000w){: .w-25 .left }
 
 [Flow Free](https://www.bigduckgames.com/flowfree) is a simple puzzle game.
 The player is presented a grid, which contains pairs of colored dots in some of the cells.  The game has been around for a long time, and the concept was originally called [Numberlink](https://en.wikipedia.org/wiki/Numberlink).  The objective is to connect each pair of dots with lines with a few rules, which we will elaborate on later.  There are several game modes, including variations on the puzzle concept and a time trial.
@@ -421,7 +419,7 @@ Read and parse puzzle: 0.0069 s (0.05%)
 ```
 
 <figure class="disp-flex center-all flex-column">
-  <img src="puzzle4-v1.gif" alt="Pathfinding: dragging through every cell" class="w-75">
+  <video src="/assets/img/2024-08-03-flow_solver/puzzle4-v1.mp4" autoplay loop muted playsinline class="w-75" aria-label="Pathfinding version 1: dragging through every cell"></video>
   <figcaption class="caption">Pathfinding version 1: Dragging through every cell.</figcaption>
 </figure>
 
@@ -447,7 +445,7 @@ Read and parse puzzle: 0.0058 s (0.05%)
 ```
 
 <figure class="disp-flex center-all flex-column">
-  <img src="puzzle4-v2.gif" alt="Pathfinding: skipping the final terminal" class="w-75">
+  <video src="/assets/img/2024-08-03-flow_solver/puzzle4-v2.mp4" autoplay loop muted playsinline class="w-75" aria-label="Pathfinding version 2: skipping the final terminal"></video>
   <figcaption class="caption">Pathfinding version 2: Dragging through every cell except the final terminal.</figcaption>
 </figure>
 
@@ -473,7 +471,7 @@ Read and parse puzzle: 0.0059 s (0.10%)
 ```
 
 <figure class="disp-flex center-all flex-column">
-  <img src="puzzle4-v3.gif" alt="Pathfinding: dragging to turns only." class="w-75">
+  <video src="/assets/img/2024-08-03-flow_solver/puzzle4-v3.mp4" autoplay loop muted playsinline class="w-75" aria-label="Pathfinding version 3: dragging to turns only"></video>
   <figcaption class="caption">Pathfinding version 3: Skipping the final terminal and dragging to turns only.</figcaption>
 </figure>
 
@@ -515,7 +513,7 @@ Read and parse puzzle: 0.0065 s (0.45%)
 ```
 
 <figure class="disp-flex center-all flex-column">
-  <img src="puzzle4-v4.gif" alt="Pathfinding: dragging to turns only." class="w-75">
+  <video src="/assets/img/2024-08-03-flow_solver/puzzle4-v4.mp4" autoplay loop muted playsinline class="w-75" aria-label="Pathfinding version 4: dragging to turns without pausing"></video>
   <figcaption class="caption">Pathfinding version 4: Removing pausing.</figcaption>
 </figure>
 
@@ -569,11 +567,11 @@ Here is a side-by-side comparison for the two pathfinding methods.
 
 <div class="disp-flex center-all">
   <figure class="disp-flex center-all flex-column">
-    <img src="puzzle5-straight_lines.gif" alt="Puzzle solving: straight lines" class="w-75">
+    <video src="/assets/img/2024-08-03-flow_solver/puzzle5-straight_lines.mp4" autoplay loop muted playsinline class="w-75" aria-label="Puzzle solving with 90-degree turns"></video>
     <figcaption class="caption">With 90-degree turns.</figcaption>
   </figure>
   <figure class="disp-flex center-all flex-column">
-    <img src="puzzle5-corner_cuts.gif" alt="Puzzle solving: cutting corners" class="w-75">
+    <video src="/assets/img/2024-08-03-flow_solver/puzzle5-corner_cuts.mp4" autoplay loop muted playsinline class="w-75" aria-label="Puzzle solving with diagonal corner cuts"></video>
     <figcaption class="caption">Optimizing diagonals.</figcaption>
   </figure>
 </div>
@@ -588,7 +586,7 @@ How does this compare for the original puzzle we were examining?
 This improvement does not make a difference.  There are only a few zigzag areas where the new pathfinding algorithm can detect a path in fewer segments, namely, the red and white pipes.  Mouse dragging is very slightly faster but the gain is offset by the time to compute a mouse path.  There's some small variation, probably due to background processes (though throughout all the timing, I only had the terminal and Flow Free apps open and closed what I could to minimize variation), but the total time is unchanged.
 
 <figure class="disp-flex center-all flex-column">
-  <img src="puzzle4-v5.gif" alt="Puzzle solving: cutting corners" class="w-75">
+  <video src="/assets/img/2024-08-03-flow_solver/puzzle4-v5.mp4" autoplay loop muted playsinline class="w-75" aria-label="Pathfinding version 5: optimizing diagonals"></video>
 </figure>
 
 ```text
@@ -613,7 +611,7 @@ To finalize the bot for time trials, I made a separate solving mode.  It would o
 There is one last obstacle to solving Flow Free time trials quickly.  After each puzzle is completed in a time trial, there is a *long* animation where the grid flips over to show the new puzzle.
 
 <figure class="disp-flex center-all flex-column">
-  <img src="slow_transition.gif" alt="Slow puzzle transition" class="w-50">
+  <video src="/assets/img/2024-08-03-flow_solver/slow_transition.mp4" autoplay loop muted playsinline class="w-50" aria-label="Slow puzzle transition animation"></video>
   <figcaption class="caption">*Insert concrete sliding sound effect.*</figcaption>
 </figure>
 
